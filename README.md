@@ -18,7 +18,7 @@
 
 <table align="center">
   <tr>
-    <td><img src="assets/support.gif" width="270" alt="A yellow character above a support chat. It thinks, searches for an order on a laptop, then talks as the reply about a refund arrives."></td>
+    <td><img src="assets/support.gif" width="270" alt="Mira, an animated person with a headset, above a support chat. She thinks, looks up an order, then talks as the reply about a refund arrives."></td>
     <td><img src="assets/tutor.gif" width="270" alt="An animated person with red curly hair and glasses above an AI tutor chat. He thinks, then explains why the sky is blue."></td>
     <td><img src="assets/booking.gif" width="270" alt="A round blue character above a booking chat. It works on a change, looks sorry when the request times out, then confirms the booking."></td>
   </tr>
