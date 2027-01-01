@@ -66,6 +66,17 @@ const res = face?.follow?.(reply) ?? reply;
 
 `agent` is your agent's name or ID. The same name always gives the same character, on every device.
 
+## No chat window yet? Use ours
+
+Two lines add a chat button and window with the face already connected:
+
+```html
+<script src="https://taamtoom.com/chat.js" defer></script>
+<ai-chat agent="support-bot" url="/api/chat"></ai-chat>
+```
+
+`url` is the address on your server that answers messages. You bring the AI model, and messages never pass through us. [Try it live, and see the settings](https://taamtoom.com/docs#chat-window).
+
 ## What it shows
 
 <p align="center"><img src="assets/states.png" width="900" alt="One character in six states: listening, thinking, searching, talking, sorry and done."></p>
@@ -105,7 +116,7 @@ Yes, with a small "face by TaamToom" link under the character. Free characters a
 
 ### Does it include a chatbot or an AI model?
 
-No. It's only the face. You bring your own agent, and the character shows what it's doing.
+No AI model: you bring your own agent, and the character shows what it's doing. If you have no chat window, there's [a small one](#no-chat-window-yet-use-ours) that connects to your agent.
 
 ### How is it different from a video avatar?
 
