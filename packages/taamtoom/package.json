@@ -1,0 +1,19 @@
+{
+  "name": "taamtoom",
+  "version": "0.1.0",
+  "description": "A face for your AI agent: an animated 3D character for React and Next.js that listens, thinks, works and talks along with its replies.",
+  "keywords": ["ai", "ai-agent", "chatbot", "avatar", "mascot", "react", "nextjs", "ai-sdk", "voice-agent", "animated"],
+  "homepage": "https://taamtoom.com/docs",
+  "author": "Vikas Ipar",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "peerDependencies": { "react": ">=18" }
+}

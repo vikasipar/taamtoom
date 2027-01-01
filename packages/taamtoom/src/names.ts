@@ -1,0 +1,6 @@
+/** The names the character engine knows, for the types. A test fails if the engine's own lists differ. */
+export const STATES = ["idle", "greeting", "listening", "thinking", "speaking", "working", "searching", "waiting", "success", "error", "apologizing", "goodbye", "sleeping", "happy", "excited", "laughing", "love", "surprised", "sad", "angry", "shy", "proud", "curious", "calm", "nervous", "determined", "playful", "eureka", "sleepy"] as const;
+export const EVENTS = ["session.start", "session.end", "user.typing", "user.speaking", "agent.thinking", "agent.tool_call", "agent.searching", "agent.speaking", "agent.waiting", "agent.needs_confirmation", "agent.idle", "agent.sleeping", "task.success", "task.error", "task.retry"] as const;
+export const MOVES = ["spin", "jump", "hop", "dance", "celebrate", "wiggle", "nod", "shake", "boop", "peek"] as const;
+export const PEOPLE = ["mira", "theo", "nia", "jonah", "milo", "poppy", "kai", "june", "layla", "marcus", "ada", "sami"] as const;
+export const SPECIES = ["chick", "octopus", "cloud", "blob", "bean", "squircle", "drop", "mochi", "ghost", "kitty", "onigiri", "pom", "star", "bao", "puff", "robot", "genie", "boxhead", "flower", "fruit"] as const;
