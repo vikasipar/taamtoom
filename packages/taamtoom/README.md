@@ -1,6 +1,6 @@
 # TaamToom for React
 
-A face for your AI agent: an animated 3D character that listens, thinks, works and talks along with its replies. For React 18 and later, and Next.js.
+TaamToom gives any AI agent a face: an animated 3D character that follows the agent's replies and shows people what it's doing. For React 18 and later, and Next.js.
 
 ```bash
 npm install taamtoom
