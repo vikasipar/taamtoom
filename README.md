@@ -75,7 +75,7 @@ Two lines add a chat button and window with the face already connected:
 <ai-chat agent="support-bot" url="/api/chat"></ai-chat>
 ```
 
-`url` is the address on your server that answers messages. You bring the AI model, and messages never pass through us. [Try it live, and see the settings](https://taamtoom.com/docs#chat-window).
+`url` is the address on your server that answers messages. You bring the AI model, and messages never pass through us. Show the character `small`, `large` or `full`, like a video call. [Try all three live](https://taamtoom.com/chat-widget).
 
 ## What it shows
 
